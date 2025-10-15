@@ -1,0 +1,16 @@
+__pycache__
+.pytest_cache
+dist
+build
+.DS_Store
+.env
+*.log
+node_modules
+coverage
+*.tmp
+*.swp
+*.bak
+venv
+env
+tmp
+cache

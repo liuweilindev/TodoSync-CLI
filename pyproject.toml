@@ -1,0 +1,16 @@
+[project]
+name = "todsync-cli"
+version = "0.0.1"
+description = "A tiny CLI for todos with simulated sync"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "Liu Wei", email = "cdlcmdmfg138@outlook.com" }
+]
+dependencies = []
+
+[project.scripts]
+todsync = "todsync.cli:main"
+
+[tool.pytest.ini_options]
+addopts = "-q"
