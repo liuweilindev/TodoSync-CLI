@@ -14,3 +14,4 @@ Quick Start
 
 Notes
 - This repo is intentionally lightweight with incremental commits.
+notes: consider conflict resolution strategies
